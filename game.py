@@ -110,6 +110,7 @@ class LiteracyGame:
         self.f_med    = self.fonts.get(38, bold=True)
         self.f_small  = self.fonts.get(28)
         self.f_tiny   = self.fonts.get(22)
+        self.f_xsmall = self.fonts.get(18)
         self.f_emoji  = self.fonts.get(50)
 
         # Game state
